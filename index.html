@@ -77,7 +77,9 @@ h2.display{font-size:clamp(44px,7vw,88px);margin-bottom:clamp(28px,4vw,48px)}
 .reel .fallback{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;height:100%;min-height:480px;padding:24px;background:linear-gradient(to top,var(--night) 10%,rgba(20,14,10,.2)),url(assets/pista.jpg) center/cover}
 
 /* music */
-.music{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
+.music{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.music .cover{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.music .player{margin-top:28px}
 .music .player iframe{width:100%;border:0;border-radius:14px;display:block}
 .music .meta p{color:var(--mute);margin-top:12px}
 
@@ -193,13 +195,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band" id="musica" data-needs="release" style="background:var(--night2)">
 <div class="wrap music">
+<img class="cover" src="assets/do-it-right.jpg" alt="Portada de Do It Right" loading="lazy">
 <div class="meta">
 <p class="label">Último release</p>
 <h2 class="display" id="rel-title" style="margin:14px 0 0">Último release</h2>
 <p id="rel-sub"></p>
-<p style="margin-top:24px"><a class="btn ghost" id="rel-link" href="#" rel="noopener" target="_blank">Escuchar completo</a></p>
-</div>
 <div class="player" id="player"></div>
+<p style="margin-top:24px"><a class="btn ghost" id="rel-link" href="#" rel="noopener" target="_blank">Escuchar en Spotify</a></p>
+</div>
 </div>
 </section>
 
@@ -246,7 +249,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band light" id="rider">
 <div class="wrap rider">
-<img src="assets/retrato.jpg" alt="Franco Villaflor con anteojos de sol al aire libre" loading="lazy">
+<img src="assets/retrato.jpg" alt="Franco Villaflor con anteojos de sol al aire libre">
 <div>
 <h2 class="display">Rider</h2>
 <div class="rgrid">

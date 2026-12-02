@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Franco Villaflor — Press Kit</title>
+<meta name="description" content="Franco Villaflor, DJ de Indie Dance, Indie Tech y Melodic House. De Buenos Aires a Ibiza: Jet Ibiza, Pacha Side B, Tantra, Sankeys.">
+<meta property="og:title" content="Franco Villaflor — Press Kit">
+<meta property="og:description" content="Indie Dance · Indie Tech · Melodic House. Videos, música, trayectoria, rider y booking.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#140e0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800;900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a club artist's press kit, loud but tidy
+   IDEA a club night poster: dark room, warm amber light, condensed lettering
+   PICTURE his own photos full-bleed; the reels played in a row like a lineup
+   COLOUR night #140e0a, cream #f4ece2, amber #e9a540, deep amber #8f4f12 on cream
+   TYPE Big Shoulders (display) + Schibsted Grotesk (text), same as the deck and his class site
+   LAYOUT laptop: hero photo full-bleed with name bottom-left; phone: name over photo, sections stack */
+:root{--night:#140e0a;--night2:#1e1611;--cream:#f4ece2;--cream2:#e9ddcf;--amber:#e9a540;--amber-ink:#8f4f12;--mute:#cdbfb0;--mute-dark:#5a4a3e;--line:#3a2c22}
+*{box-sizing:border-box;min-width:0;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--night);color:var(--cream);font:17px/1.55 'Schibsted Grotesk',Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.light{background:var(--cream);color:var(--night)}
+.display{font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.01em}
+h2.display{font-size:clamp(44px,7vw,88px);margin-bottom:clamp(28px,4vw,48px)}
+.label{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.light .label{color:var(--amber-ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--amber);background:var(--amber);color:var(--night);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.nav a:focus-visible,.arrow:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--cream);border-color:var(--cream)}
+.btn.ghost:hover{background:rgba(244,236,226,.12)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(20,14,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:60px;padding-left:max(5vw,16px);padding-right:max(5vw,16px);max-width:1340px;margin:0 auto}
+.nav .logo{font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.nav .logo span{color:var(--amber)}
+.nav ul{display:flex;gap:22px;list-style:none;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul a{font-size:15px;font-weight:600;text-decoration:none;color:var(--mute);white-space:nowrap;padding:8px 0}
+.nav ul a:hover{color:var(--cream)}
+
+/* hero */
+.hero{position:relative;min-height:min(92svh,900px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,10,.96) 0%,rgba(20,14,10,.55) 40%,rgba(20,14,10,.05) 72%)}
+.hero .copy{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(68px,13vw,200px)}
+.hero .genres{font-size:clamp(18px,2.2vw,26px);font-weight:600;margin-top:20px}
+.hero .genres b{color:var(--amber);font-weight:600}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+
+/* highlights */
+.hl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line)}
+.hl div{background:var(--night2);padding:28px 24px}
+.hl p.big{font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:clamp(28px,3vw,40px);text-transform:uppercase;line-height:1;margin:10px 0 8px}
+.hl p.sm{color:var(--mute);font-size:15px}
+
+/* videos */
+.reels-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.reels-head p{color:var(--mute);max-width:520px;margin-bottom:clamp(28px,4vw,48px)}
+.arrows{display:flex;gap:10px;margin-bottom:clamp(28px,4vw,48px)}
+.arrow{width:48px;height:48px;border-radius:50%;border:2px solid var(--cream);background:transparent;color:var(--cream);font-size:22px;cursor:pointer}
+.arrow:hover{background:var(--cream);color:var(--night)}
+.reels{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--line) transparent}
+.reels.solo{justify-content:center}
+.reel{flex:0 0 min(360px,86vw);scroll-snap-align:start;background:var(--night2);border-radius:14px;overflow:hidden;min-height:480px}
+.reel .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:100%!important;border-radius:14px!important}
+.reel .fallback{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;height:100%;min-height:480px;padding:24px;background:linear-gradient(to top,var(--night) 10%,rgba(20,14,10,.2)),url(assets/pista.jpg) center/cover}
+
+/* music */
+.music{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
+.music .player iframe{width:100%;border:0;border-radius:14px;display:block}
+.music .meta p{color:var(--mute);margin-top:12px}
+
+/* bio */
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.bio img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:78% 50%;border-radius:6px;position:sticky;top:84px}
+.bio p{font-size:clamp(17px,1.6vw,19px);color:#2e231c;margin-bottom:18px;max-width:62ch}
+.bio p b{color:var(--night)}
+
+/* trayectoria */
+.tray{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.venue{padding:16px 0;border-bottom:1px solid var(--line)}
+.venue:first-of-type{border-top:1px solid var(--line)}
+.venue h3{font-size:22px;font-weight:700}
+.venue p{color:var(--mute);font-size:16px}
+.city{margin-bottom:30px}
+.city .label{margin-bottom:8px}
+.city p{font-size:20px;font-weight:600;line-height:1.45}
+
+/* cabina */
+.shared{background:var(--amber);color:var(--night)}
+.shared .label{color:var(--night)}
+.shared ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 36px;margin-top:18px}
+.shared li{font-family:'Big Shoulders','Arial Narrow',sans-serif;font-weight:900;font-size:clamp(44px,7vw,96px);text-transform:uppercase;line-height:1}
+
+/* rider */
+.rider{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.rider img{width:100%;height:100%;min-height:480px;max-height:720px;object-fit:cover;border-radius:6px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px}
+.rgrid div{border-top:4px solid var(--amber);padding-top:18px}
+.rgrid ul{padding-left:20px;margin-top:10px;color:#2e231c}
+.rgrid li{margin-bottom:4px}
+
+/* booking */
+.book{position:relative;overflow:hidden}
+.book .bg{position:absolute;inset:0 0 0 auto;width:42%;height:100%;object-fit:cover;opacity:.9}
+.book::before{content:"";position:absolute;inset:0 0 0 auto;width:42%;background:linear-gradient(to right,var(--night),rgba(20,14,10,0) 60%);z-index:1}
+.book .wrap{position:relative;z-index:2}
+.book .inner{max-width:640px}
+.book .lead{font-size:clamp(19px,2vw,23px);color:var(--mute);margin-bottom:32px}
+.contacts{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.contacts .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.contacts .txt{color:var(--mute);font-size:16px;overflow-wrap:anywhere}
+.socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.toast{font-size:15px;color:var(--amber);min-height:22px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:900px){
+.hl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.music,.bio,.tray,.rider{grid-template-columns:minmax(0,1fr)}
+.bio img{position:static;aspect-ratio:4/3}
+.rider img{max-height:420px}
+.book .bg,.book::before{display:none}
+.nav ul{display:none}
+}
+@media(max-width:520px){.rgrid{grid-template-columns:minmax(0,1fr)}.hl div{padding:20px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Secciones">
+<div class="in">
+<a class="logo" href="#top">Franco <span>Villaflor</span></a>
+<ul>
+<li><a href="#videos">Videos</a></li>
+<li data-needs="release"><a href="#musica">Música</a></li>
+<li><a href="#bio">Bio</a></li>
+<li><a href="#trayectoria">Trayectoria</a></li>
+<li><a href="#rider">Rider</a></li>
+<li><a href="#booking">Booking</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="hero" id="top">
+<img src="assets/hero.jpg" alt="Franco Villaflor tocando frente a una pista llena, con luces cálidas" fetchpriority="high">
+<div class="copy band">
+<div class="wrap">
+<h1 class="display">Franco<br>Villaflor</h1>
+<p class="genres">Indie Dance · Indie Tech · Melodic House <b>— de Buenos Aires a Ibiza</b></p>
+<div class="ctas">
+<a class="btn" href="#videos">Ver videos</a>
+<a class="btn ghost" href="#booking">Booking</a>
+</div>
+</div>
+</div>
+</header>
+
+<section class="hl" aria-label="Lo más destacado">
+<div><p class="label">Residencia</p><p class="big">Jet Ibiza</p><p class="sm">Viernes en Playa d’en Bossa, desde 2018</p></div>
+<div><p class="label">Ibiza</p><p class="big">Pacha Side B · Tantra · Sankeys</p><p class="sm">Unusual Suspects en Sankeys</p></div>
+<div><p class="label">Buenos Aires</p><p class="big">Afrika · Crobar · Pacha</p><p class="sm">Y Elements y Jet</p></div>
+<div><p class="label">Prensa</p><p class="big">Mixmag Spain · DJ Mag Europa</p><p class="sm">Menciones de sus producciones</p></div>
+</section>
+
+<section class="band" id="videos">
+<div class="wrap">
+<div class="reels-head">
+<div>
+<h2 class="display">En la cabina</h2>
+<p>Lo que pasa en la pista cuando toca Franco.</p>
+</div>
+<div class="arrows" id="arrows" hidden>
+<button class="arrow" type="button" id="prev" aria-label="Video anterior">←</button>
+<button class="arrow" type="button" id="next" aria-label="Video siguiente">→</button>
+</div>
+</div>
+<div class="reels" id="reels"></div>
+</div>
+</section>
+
+<section class="band" id="musica" data-needs="release" style="background:var(--night2)">
+<div class="wrap music">
+<div class="meta">
+<p class="label">Último release</p>
+<h2 class="display" id="rel-title" style="margin:14px 0 0">Último release</h2>
+<p id="rel-sub"></p>
+<p style="margin-top:24px"><a class="btn ghost" id="rel-link" href="#" rel="noopener" target="_blank">Escuchar completo</a></p>
+</div>
+<div class="player" id="player"></div>
+</div>
+</section>
+
+<section class="band light" id="bio">
+<div class="wrap bio">
+<img src="assets/bio.jpg" alt="Retrato de Franco Villaflor al atardecer" loading="lazy">
+<div>
+<h2 class="display">Biografía</h2>
+<p>Franco Villaflor es DJ y productor de <b>Indie Dance, Indie Tech y Melodic House</b> con base en Buenos Aires. Sus sets cruzan el house, el indie y el techno con una idea clara: convertir cada pista en una experiencia intensa y envolvente.</p>
+<p>Su carrera tomó vuelo internacional en <b>Ibiza</b>, donde desde 2018 fue residente de los viernes en <b>Jet Ibiza</b>, residente en Benimussa Park y pasó por <b>Pacha Side B</b>, <b>Tantra</b> y <b>Sankeys</b>, en la fiesta Unusual Suspects. En Buenos Aires tocó en Afrika, Crobar, Elements, Jet y Pacha, y su música lo llevó a Madrid, Barcelona, Mykonos, Montevideo y Punta del Este.</p>
+<p>Sus lanzamientos recibieron apoyo de artistas de la escena y menciones en <b>Mixmag Spain</b> y <b>DJ Mag Europa</b>. En su sonido se escuchan ecos de Adam Ten, Mita Gami, Solomun y MaxStyler.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="trayectoria">
+<div class="wrap">
+<h2 class="display">Trayectoria</h2>
+<div class="tray">
+<div>
+<p class="label" style="margin-bottom:12px">Ibiza</p>
+<div class="venue"><h3>Jet Ibiza</h3><p>Residente de los viernes, desde 2018</p></div>
+<div class="venue"><h3>Pacha Side B</h3><p>2019</p></div>
+<div class="venue"><h3>Benimussa Park</h3><p>Residente · hoy 528 Ibiza</p></div>
+<div class="venue"><h3>Tantra Ibiza</h3><p>Playa d’en Bossa</p></div>
+<div class="venue"><h3>Sankeys Ibiza</h3><p>Fiesta Unusual Suspects</p></div>
+</div>
+<div>
+<div class="city"><p class="label">Buenos Aires</p><p>Afrika · Crobar · Elements · Jet · Pacha</p></div>
+<div class="city"><p class="label">Uruguay</p><p>SelvaMonos House, Carrasco (Montevideo)<br>Ovo Beach Club, Punta del Este<br>La Huella, Punta del Este</p></div>
+<div class="city"><p class="label">España</p><p>Black Haus, Madrid<br>Café del Mar, Barcelona<br>Panda Club House</p></div>
+<div class="city"><p class="label">Grecia</p><p>Paradise Beach Club, Mykonos</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band shared" aria-label="Compartió cabina con">
+<div class="wrap">
+<p class="label">Compartió cabina con</p>
+<ul><li>Space Motion</li><li>Armina</li><li>Kevin Di Serna</li><li>Recondite</li></ul>
+</div>
+</section>
+
+<section class="band light" id="rider">
+<div class="wrap rider">
+<img src="assets/retrato.jpg" alt="Franco Villaflor con anteojos de sol al aire libre" loading="lazy">
+<div>
+<h2 class="display">Rider</h2>
+<div class="rgrid">
+<div><p class="label">Técnico</p><ul><li>2 × Pioneer CDJ-3000</li><li>1 × Pioneer DJM-V10</li><li>1 × Pioneer RMX-1000</li></ul></div>
+<div><p class="label">Transporte</p><ul><li>Pasaje ida y vuelta desde Buenos Aires</li><li>Traslado del hotel al evento, ida y vuelta</li></ul></div>
+<div><p class="label">Hospitality</p><ul><li>1 botella de Absolut</li><li>3 Corona</li><li>5 Red Bull</li><li>6 aguas</li><li>3 Sprite</li></ul></div>
+<div><p class="label">Alojamiento</p><ul><li>Hotel de 3 a 5 estrellas</li><li>1 habitación con cama doble</li><li>Comidas y bebidas durante la estadía a cargo del promotor</li></ul></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band book" id="booking">
+<img class="bg" src="assets/pista.jpg" alt="" loading="lazy">
+<div class="wrap">
+<div class="inner">
+<h2 class="display">Booking</h2>
+<p class="lead">Fechas, festivales y clubes: escribime y te respondo con disponibilidad y condiciones.</p>
+<div class="contacts" id="contacts"></div>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+<div class="socials" id="socials"></div>
+</div>
+</div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+<div class="wrap"><span>© Franco Villaflor</span><span>Indie Dance · Indie Tech · Melodic House</span></div>
+</footer>
+
+<script>
+{
+/* ====== DATOS: editá solo esta parte ====== */
+const DATOS = {
+  // Links de reels o posts de Instagram (Compartir › Copiar enlace)
+  reels: [
+    "https://www.instagram.com/p/DYiSeEoFPfj/"
+  ],
+  // Último release: link de Spotify, SoundCloud o YouTube
+  release: { url: "", titulo: "", detalle: "" },
+  email: "francovillaflorbookings@gmail.com",
+  whatsapp: "",        // solo números, con código de país. Ej: 5491100000000
+  instagram: "",       // usuario sin @
+  soundcloud: "",      // link completo
+  spotify: "",         // link completo
+  youtube: ""          // link completo
+};
+/* ========================================== */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clean = u => { try { const x = new URL(u); return x.origin + x.pathname.replace(/\/?$/, '/'); } catch (e) { return ''; } };
+
+// Reels
+const reelsEl = document.getElementById('reels');
+const reels = DATOS.reels.map(clean).filter(Boolean);
+reelsEl.innerHTML = reels.map(u => `<div class="reel"><blockquote class="instagram-media" data-instgrm-permalink="${esc(u)}" data-instgrm-version="14"><div class="fallback"><p class="label">Instagram</p><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Ver video</a></div></blockquote></div>`).join('');
+if (reels.length === 1) reelsEl.classList.add('solo');
+if (reels.length > 1) {
+  document.getElementById('arrows').hidden = false;
+  const step = dir => { const w = reelsEl.querySelector('.reel').offsetWidth + 24; reelsEl.scrollBy({ left: dir * w, behavior: 'smooth' }); };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  reelsEl.tabIndex = 0;
+  reelsEl.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+}
+if (reels.length) { const s = document.createElement('script'); s.async = true; s.src = 'https://www.instagram.com/embed.js'; document.body.appendChild(s); }
+
+// Release
+const r = DATOS.release;
+const embed = u => {
+  try {
+    const x = new URL(u);
+    if (x.hostname.includes('spotify.com')) { const m = x.pathname.match(/(track|album|playlist|episode)\/([A-Za-z0-9]+)/); if (m) return { src: `https://open.spotify.com/embed/${m[1]}/${m[2]}?theme=0`, h: m[1] === 'track' ? 232 : 452 }; }
+    if (x.hostname.includes('soundcloud.com')) return { src: 'https://w.soundcloud.com/player/?url=' + encodeURIComponent(u) + '&color=%23e9a540&visual=true', h: 400 };
+    if (x.hostname.includes('youtube.com') || x.hostname === 'youtu.be') { const id = x.hostname === 'youtu.be' ? x.pathname.slice(1) : x.searchParams.get('v'); if (id) return { src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id), h: 400 }; }
+  } catch (e) {}
+  return null;
+};
+const em = r.url ? embed(r.url) : null;
+if (em) {
+  document.getElementById('player').innerHTML = `<iframe src="${esc(em.src)}" height="${em.h}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Reproductor del último release"></iframe>`;
+  if (r.titulo) document.getElementById('rel-title').textContent = r.titulo;
+  document.getElementById('rel-sub').textContent = r.detalle || '';
+  document.getElementById('rel-link').href = r.url;
+} else {
+  document.querySelectorAll('[data-needs="release"]').forEach(el => el.hidden = true);
+}
+
+// Booking
+const c = document.getElementById('contacts');
+let html = '';
+if (DATOS.whatsapp) html += `<div class="row"><a class="btn" href="https://wa.me/${esc(DATOS.whatsapp.replace(/\D/g, ''))}?text=${encodeURIComponent('Hola Franco, te escribo por una fecha:')}" target="_blank" rel="noopener">Escribir por WhatsApp</a><span class="txt">+${esc(DATOS.whatsapp.replace(/\D/g, ''))}</span></div>`;
+if (DATOS.email) html += `<div class="row"><a class="btn ${DATOS.whatsapp ? 'ghost' : ''}" href="mailto:${esc(DATOS.email)}?subject=${encodeURIComponent('Booking Franco Villaflor')}">Mandar un mail</a><button class="btn ghost" type="button" id="copy">Copiar mail</button><span class="txt">${esc(DATOS.email)}</span></div>`;
+c.innerHTML = html;
+const copy = document.getElementById('copy');
+if (copy) copy.addEventListener('click', async () => {
+  const t = document.getElementById('toast');
+  try { await navigator.clipboard.writeText(DATOS.email); t.textContent = 'Mail copiado.'; } catch (e) { t.textContent = 'No se pudo copiar: ' + DATOS.email; }
+});
+const soc = [
+  DATOS.instagram && ['Instagram', 'https://www.instagram.com/' + DATOS.instagram.replace(/^@/, '') + '/'],
+  DATOS.soundcloud && ['SoundCloud', DATOS.soundcloud],
+  DATOS.spotify && ['Spotify', DATOS.spotify],
+  DATOS.youtube && ['YouTube', DATOS.youtube]
+].filter(Boolean);
+document.getElementById('socials').innerHTML = soc.map(([n, u]) => `<a class="btn ghost" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('');
+}
+</script>
+</body>
+</html>

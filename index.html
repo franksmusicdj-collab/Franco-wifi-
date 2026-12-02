@@ -74,6 +74,9 @@ h2.display{font-size:clamp(44px,7vw,88px);margin-bottom:clamp(28px,4vw,48px)}
 .arrow:hover{background:var(--cream);color:var(--night)}
 .reels{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--line) transparent}
 .reels.solo{justify-content:center}
+.cabina-grid{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr) minmax(0,240px);gap:24px;align-items:stretch}
+.cabina-grid .side{width:100%;height:100%;min-height:480px;max-height:720px;object-fit:cover;border-radius:14px;align-self:center}
+@media(max-width:1000px){.cabina-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cabina-grid .reels{grid-column:1/-1;grid-row:1}.cabina-grid .side{min-height:0;aspect-ratio:3/4}}
 .reel{flex:0 0 min(360px,86vw);scroll-snap-align:start;background:var(--night2);border-radius:14px;overflow:hidden;min-height:480px}
 .reel .instagram-media{margin:0!important;min-width:0!important;width:100%!important;max-width:100%!important;border-radius:14px!important}
 .reel .fallback{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;height:100%;min-height:480px;padding:24px;background:linear-gradient(to top,var(--night) 10%,rgba(20,14,10,.2)),url(assets/pista.jpg) center/cover}
@@ -191,7 +194,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <button class="arrow" type="button" id="next" aria-label="Video siguiente">→</button>
 </div>
 </div>
+<div class="cabina-grid">
+<img class="side" src="assets/lado-izq.jpg" alt="Franco en las bandejas con el brazo en alto" loading="lazy">
 <div class="reels" id="reels"></div>
+<img class="side" src="assets/lado-der.jpg" alt="Franco con el público bajo luz roja" loading="lazy">
+</div>
 </div>
 </section>
 
